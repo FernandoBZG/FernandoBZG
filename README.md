@@ -1,7 +1,7 @@
 # Hi, I'm Fernando! 👋
 
 ### About Me
-- 🎓 I'm a Civil Engineering student in Brazil.
+- 🎓 I'm a Civil Engineer in Brazil.
 - 🌌 I have a passion for Astronomy.
 - 🎮 I enjoy playing video games.
 - 🌐 I have intermediate proficiency in English.
